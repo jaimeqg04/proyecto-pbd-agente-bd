@@ -1,0 +1,577 @@
+[
+ {
+  "id": 1,
+  "nivel": "fácil",
+  "pregunta": "¿Cuántos clientes hay?",
+  "esperado": [
+   [
+    40
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 2,
+  "nivel": "fácil",
+  "pregunta": "¿Cuántos productos hay?",
+  "esperado": [
+   [
+    20
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 3,
+  "nivel": "fácil",
+  "pregunta": "Dame los nombres de los clientes de Cáceres.",
+  "esperado": [
+   [
+    "Pablo Romero"
+   ],
+   [
+    "Lucía Pérez"
+   ],
+   [
+    "Luis Pérez"
+   ],
+   [
+    "Carlos Pérez"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 4,
+  "nivel": "fácil",
+  "pregunta": "Dame el nombre y el precio de los productos de la categoría Audio.",
+  "esperado": [
+   [
+    "Auriculares",
+    400
+   ],
+   [
+    "Altavoz",
+    489
+   ],
+   [
+    "Micrófono",
+    267
+   ],
+   [
+    "Barra de sonido",
+    21
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 5,
+  "nivel": "fácil",
+  "pregunta": "Dame los nombres de los productos que cuestan más de 300 euros.",
+  "esperado": [
+   [
+    "Portátil"
+   ],
+   [
+    "Disco SSD"
+   ],
+   [
+    "Auriculares"
+   ],
+   [
+    "Altavoz"
+   ],
+   [
+    "Cafetera"
+   ],
+   [
+    "Ventilador"
+   ],
+   [
+    "Tostadora"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 6,
+  "nivel": "fácil",
+  "pregunta": "¿Cuántos pedidos están pendientes?",
+  "esperado": [
+   [
+    21
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 7,
+  "nivel": "fácil",
+  "pregunta": "¿Cuál es el precio del producto más caro?",
+  "esperado": [
+   [
+    559
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 8,
+  "nivel": "fácil",
+  "pregunta": "¿Cuántas categorías distintas de productos hay?",
+  "esperado": [
+   [
+    4
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 9,
+  "nivel": "fácil",
+  "pregunta": "Dame los nombres de los productos con stock inferior a 10 unidades.",
+  "esperado": [
+   [
+    "Portátil"
+   ],
+   [
+    "Teclado"
+   ],
+   [
+    "Ventilador"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 10,
+  "nivel": "fácil",
+  "pregunta": "¿Cuántos pedidos se hicieron en marzo de 2025?",
+  "esperado": [
+   [
+    18
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 11,
+  "nivel": "media",
+  "pregunta": "¿Cuántos clientes hay en cada ciudad? Devuelve ciudad y número.",
+  "esperado": [
+   [
+    "Madrid",
+    8
+   ],
+   [
+    "Valencia",
+    14
+   ],
+   [
+    "Cáceres",
+    4
+   ],
+   [
+    "Bilbao",
+    6
+   ],
+   [
+    "Sevilla",
+    8
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 12,
+  "nivel": "media",
+  "pregunta": "¿Cuántos pedidos hay en cada estado? Devuelve estado y número.",
+  "esperado": [
+   [
+    "entregado",
+    118
+   ],
+   [
+    "enviado",
+    39
+   ],
+   [
+    "pendiente",
+    21
+   ],
+   [
+    "cancelado",
+    22
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 13,
+  "nivel": "media",
+  "pregunta": "Precio medio de los productos de cada categoría, con 2 decimales. Devuelve categoría y media.",
+  "esperado": [
+   [
+    "Informática",
+    230.83
+   ],
+   [
+    "Audio",
+    294.25
+   ],
+   [
+    "Hogar",
+    327.4
+   ],
+   [
+    "Oficina",
+    154.6
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 14,
+  "nivel": "media",
+  "pregunta": "Stock total de cada categoría. Devuelve categoría y stock.",
+  "esperado": [
+   [
+    "Informática",
+    181
+   ],
+   [
+    "Audio",
+    149
+   ],
+   [
+    "Hogar",
+    174
+   ],
+   [
+    "Oficina",
+    194
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 15,
+  "nivel": "media",
+  "pregunta": "Dame los 3 productos más caros (nombre y precio), de mayor a menor precio.",
+  "esperado": [
+   [
+    "Cafetera",
+    559
+   ],
+   [
+    "Portátil",
+    515
+   ],
+   [
+    "Altavoz",
+    489
+   ]
+  ],
+  "ordenado": true
+ },
+ {
+  "id": 16,
+  "nivel": "media",
+  "pregunta": "¿Cuántos pedidos han hecho los clientes de Madrid?",
+  "esperado": [
+   [
+    40
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 17,
+  "nivel": "media",
+  "pregunta": "¿Cuántas unidades se han pedido del producto Teclado, contando todos los pedidos?",
+  "esperado": [
+   [
+    75
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 18,
+  "nivel": "media",
+  "pregunta": "Dame los nombres de los clientes que no han hecho ningún pedido.",
+  "esperado": [
+   [
+    "Luis López"
+   ],
+   [
+    "Diego López"
+   ],
+   [
+    "Carlos Romero"
+   ],
+   [
+    "Ana Moreno"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 19,
+  "nivel": "media",
+  "pregunta": "Dame los nombres de los productos que nunca se han pedido.",
+  "esperado": [
+   [
+    "Pizarra"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 20,
+  "nivel": "media",
+  "pregunta": "¿Cuál es el importe total de todos los pedidos no cancelados? El importe es cantidad por precio unitario.",
+  "esperado": [
+   [
+    227478
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 21,
+  "nivel": "difícil",
+  "pregunta": "Dame los 5 clientes que más han gastado sin contar pedidos cancelados (nombre y total), de mayor a menor.",
+  "esperado": [
+   [
+    "Lucía Díaz",
+    12493
+   ],
+   [
+    "Sara Pérez",
+    10179
+   ],
+   [
+    "Elena Romero",
+    10028
+   ],
+   [
+    "Pablo Ruiz",
+    8945
+   ],
+   [
+    "Diego Pérez",
+    8728
+   ]
+  ],
+  "ordenado": true
+ },
+ {
+  "id": 22,
+  "nivel": "difícil",
+  "pregunta": "Importe vendido por categoría sin contar pedidos cancelados. Devuelve categoría e importe.",
+  "esperado": [
+   [
+    "Informática",
+    55354
+   ],
+   [
+    "Hogar",
+    82076
+   ],
+   [
+    "Audio",
+    61256
+   ],
+   [
+    "Oficina",
+    28792
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 23,
+  "nivel": "difícil",
+  "pregunta": "¿Cuál es el producto con más unidades pedidas, contando todos los pedidos? Devuelve nombre y unidades.",
+  "esperado": [
+   [
+    "Tostadora",
+    76
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 24,
+  "nivel": "difícil",
+  "pregunta": "Importe de los pedidos no cancelados de cada mes de 2025. Devuelve el número de mes y el importe, ordenado por mes.",
+  "esperado": [
+   [
+    1,
+    21318
+   ],
+   [
+    2,
+    22273
+   ],
+   [
+    3,
+    16443
+   ],
+   [
+    4,
+    16127
+   ],
+   [
+    5,
+    23535
+   ],
+   [
+    6,
+    16989
+   ],
+   [
+    7,
+    10235
+   ],
+   [
+    8,
+    30920
+   ],
+   [
+    9,
+    16138
+   ],
+   [
+    10,
+    17180
+   ],
+   [
+    11,
+    21170
+   ],
+   [
+    12,
+    15150
+   ]
+  ],
+  "ordenado": true
+ },
+ {
+  "id": 25,
+  "nivel": "difícil",
+  "pregunta": "Dame los nombres de los clientes con más de 8 pedidos.",
+  "esperado": [
+   [
+    "Lucía Díaz"
+   ],
+   [
+    "Pablo Ruiz"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 26,
+  "nivel": "difícil",
+  "pregunta": "¿Cuál es el importe medio por pedido, contando todos los pedidos? Con 2 decimales.",
+  "esperado": [
+   [
+    1277.4
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 27,
+  "nivel": "difícil",
+  "pregunta": "Dame los nombres de los productos con precio superior al precio medio.",
+  "esperado": [
+   [
+    "Portátil"
+   ],
+   [
+    "Disco SSD"
+   ],
+   [
+    "Auriculares"
+   ],
+   [
+    "Altavoz"
+   ],
+   [
+    "Micrófono"
+   ],
+   [
+    "Cafetera"
+   ],
+   [
+    "Aspiradora"
+   ],
+   [
+    "Ventilador"
+   ],
+   [
+    "Tostadora"
+   ],
+   [
+    "Impresora"
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 28,
+  "nivel": "difícil",
+  "pregunta": "Gasto total por ciudad sin contar pedidos cancelados. Devuelve ciudad y total.",
+  "esperado": [
+   [
+    "Madrid",
+    48961
+   ],
+   [
+    "Valencia",
+    91906
+   ],
+   [
+    "Bilbao",
+    18901
+   ],
+   [
+    "Cáceres",
+    25637
+   ],
+   [
+    "Sevilla",
+    42073
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 29,
+  "nivel": "difícil",
+  "pregunta": "¿Cuántos clientes distintos han pedido algún producto de la categoría Audio?",
+  "esperado": [
+   [
+    35
+   ]
+  ],
+  "ordenado": false
+ },
+ {
+  "id": 30,
+  "nivel": "difícil",
+  "pregunta": "¿Cuál es el pedido de mayor importe? Devuelve id del pedido, nombre del cliente e importe.",
+  "esperado": [
+   [
+    10,
+    "Lucía Díaz",
+    3802
+   ]
+  ],
+  "ordenado": false
+ }
+]

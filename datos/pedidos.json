@@ -1,0 +1,1202 @@
+[
+ {
+  "id": 1,
+  "cliente_id": 20,
+  "fecha": "2025-11-24",
+  "estado": "entregado"
+ },
+ {
+  "id": 2,
+  "cliente_id": 34,
+  "fecha": "2025-01-01",
+  "estado": "entregado"
+ },
+ {
+  "id": 3,
+  "cliente_id": 6,
+  "fecha": "2025-02-13",
+  "estado": "enviado"
+ },
+ {
+  "id": 4,
+  "cliente_id": 9,
+  "fecha": "2025-12-04",
+  "estado": "entregado"
+ },
+ {
+  "id": 5,
+  "cliente_id": 14,
+  "fecha": "2025-10-04",
+  "estado": "enviado"
+ },
+ {
+  "id": 6,
+  "cliente_id": 24,
+  "fecha": "2025-08-13",
+  "estado": "pendiente"
+ },
+ {
+  "id": 7,
+  "cliente_id": 15,
+  "fecha": "2025-10-29",
+  "estado": "entregado"
+ },
+ {
+  "id": 8,
+  "cliente_id": 5,
+  "fecha": "2025-01-17",
+  "estado": "pendiente"
+ },
+ {
+  "id": 9,
+  "cliente_id": 18,
+  "fecha": "2025-12-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 10,
+  "cliente_id": 27,
+  "fecha": "2025-04-08",
+  "estado": "entregado"
+ },
+ {
+  "id": 11,
+  "cliente_id": 7,
+  "fecha": "2025-02-01",
+  "estado": "entregado"
+ },
+ {
+  "id": 12,
+  "cliente_id": 9,
+  "fecha": "2025-08-05",
+  "estado": "entregado"
+ },
+ {
+  "id": 13,
+  "cliente_id": 6,
+  "fecha": "2025-05-02",
+  "estado": "entregado"
+ },
+ {
+  "id": 14,
+  "cliente_id": 17,
+  "fecha": "2025-08-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 15,
+  "cliente_id": 4,
+  "fecha": "2025-06-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 16,
+  "cliente_id": 5,
+  "fecha": "2025-12-12",
+  "estado": "pendiente"
+ },
+ {
+  "id": 17,
+  "cliente_id": 34,
+  "fecha": "2025-06-11",
+  "estado": "cancelado"
+ },
+ {
+  "id": 18,
+  "cliente_id": 9,
+  "fecha": "2025-12-10",
+  "estado": "enviado"
+ },
+ {
+  "id": 19,
+  "cliente_id": 35,
+  "fecha": "2025-04-20",
+  "estado": "entregado"
+ },
+ {
+  "id": 20,
+  "cliente_id": 19,
+  "fecha": "2025-03-22",
+  "estado": "entregado"
+ },
+ {
+  "id": 21,
+  "cliente_id": 17,
+  "fecha": "2025-03-01",
+  "estado": "pendiente"
+ },
+ {
+  "id": 22,
+  "cliente_id": 22,
+  "fecha": "2025-04-15",
+  "estado": "enviado"
+ },
+ {
+  "id": 23,
+  "cliente_id": 28,
+  "fecha": "2025-05-22",
+  "estado": "entregado"
+ },
+ {
+  "id": 24,
+  "cliente_id": 28,
+  "fecha": "2025-10-15",
+  "estado": "entregado"
+ },
+ {
+  "id": 25,
+  "cliente_id": 3,
+  "fecha": "2025-07-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 26,
+  "cliente_id": 24,
+  "fecha": "2025-01-21",
+  "estado": "pendiente"
+ },
+ {
+  "id": 27,
+  "cliente_id": 27,
+  "fecha": "2025-11-14",
+  "estado": "enviado"
+ },
+ {
+  "id": 28,
+  "cliente_id": 12,
+  "fecha": "2025-06-20",
+  "estado": "enviado"
+ },
+ {
+  "id": 29,
+  "cliente_id": 13,
+  "fecha": "2025-08-24",
+  "estado": "entregado"
+ },
+ {
+  "id": 30,
+  "cliente_id": 26,
+  "fecha": "2025-06-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 31,
+  "cliente_id": 33,
+  "fecha": "2025-07-24",
+  "estado": "enviado"
+ },
+ {
+  "id": 32,
+  "cliente_id": 3,
+  "fecha": "2025-02-25",
+  "estado": "entregado"
+ },
+ {
+  "id": 33,
+  "cliente_id": 13,
+  "fecha": "2025-05-11",
+  "estado": "entregado"
+ },
+ {
+  "id": 34,
+  "cliente_id": 21,
+  "fecha": "2025-12-06",
+  "estado": "pendiente"
+ },
+ {
+  "id": 35,
+  "cliente_id": 19,
+  "fecha": "2025-10-11",
+  "estado": "entregado"
+ },
+ {
+  "id": 36,
+  "cliente_id": 14,
+  "fecha": "2025-08-09",
+  "estado": "enviado"
+ },
+ {
+  "id": 37,
+  "cliente_id": 31,
+  "fecha": "2025-03-28",
+  "estado": "enviado"
+ },
+ {
+  "id": 38,
+  "cliente_id": 15,
+  "fecha": "2025-04-12",
+  "estado": "entregado"
+ },
+ {
+  "id": 39,
+  "cliente_id": 5,
+  "fecha": "2025-08-22",
+  "estado": "entregado"
+ },
+ {
+  "id": 40,
+  "cliente_id": 10,
+  "fecha": "2025-12-02",
+  "estado": "enviado"
+ },
+ {
+  "id": 41,
+  "cliente_id": 12,
+  "fecha": "2025-12-23",
+  "estado": "entregado"
+ },
+ {
+  "id": 42,
+  "cliente_id": 8,
+  "fecha": "2025-08-22",
+  "estado": "entregado"
+ },
+ {
+  "id": 43,
+  "cliente_id": 36,
+  "fecha": "2025-08-17",
+  "estado": "pendiente"
+ },
+ {
+  "id": 44,
+  "cliente_id": 18,
+  "fecha": "2025-08-14",
+  "estado": "entregado"
+ },
+ {
+  "id": 45,
+  "cliente_id": 9,
+  "fecha": "2025-03-19",
+  "estado": "entregado"
+ },
+ {
+  "id": 46,
+  "cliente_id": 22,
+  "fecha": "2025-10-05",
+  "estado": "entregado"
+ },
+ {
+  "id": 47,
+  "cliente_id": 25,
+  "fecha": "2025-10-27",
+  "estado": "cancelado"
+ },
+ {
+  "id": 48,
+  "cliente_id": 31,
+  "fecha": "2025-01-04",
+  "estado": "cancelado"
+ },
+ {
+  "id": 49,
+  "cliente_id": 28,
+  "fecha": "2025-09-06",
+  "estado": "entregado"
+ },
+ {
+  "id": 50,
+  "cliente_id": 2,
+  "fecha": "2025-07-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 51,
+  "cliente_id": 28,
+  "fecha": "2025-03-11",
+  "estado": "pendiente"
+ },
+ {
+  "id": 52,
+  "cliente_id": 14,
+  "fecha": "2025-08-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 53,
+  "cliente_id": 4,
+  "fecha": "2025-06-29",
+  "estado": "entregado"
+ },
+ {
+  "id": 54,
+  "cliente_id": 16,
+  "fecha": "2025-04-13",
+  "estado": "pendiente"
+ },
+ {
+  "id": 55,
+  "cliente_id": 8,
+  "fecha": "2025-10-16",
+  "estado": "cancelado"
+ },
+ {
+  "id": 56,
+  "cliente_id": 2,
+  "fecha": "2025-06-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 57,
+  "cliente_id": 8,
+  "fecha": "2025-10-17",
+  "estado": "enviado"
+ },
+ {
+  "id": 58,
+  "cliente_id": 22,
+  "fecha": "2025-01-07",
+  "estado": "pendiente"
+ },
+ {
+  "id": 59,
+  "cliente_id": 34,
+  "fecha": "2025-11-30",
+  "estado": "entregado"
+ },
+ {
+  "id": 60,
+  "cliente_id": 16,
+  "fecha": "2025-08-26",
+  "estado": "entregado"
+ },
+ {
+  "id": 61,
+  "cliente_id": 17,
+  "fecha": "2025-06-24",
+  "estado": "entregado"
+ },
+ {
+  "id": 62,
+  "cliente_id": 27,
+  "fecha": "2025-09-08",
+  "estado": "entregado"
+ },
+ {
+  "id": 63,
+  "cliente_id": 6,
+  "fecha": "2025-05-31",
+  "estado": "entregado"
+ },
+ {
+  "id": 64,
+  "cliente_id": 34,
+  "fecha": "2025-06-26",
+  "estado": "entregado"
+ },
+ {
+  "id": 65,
+  "cliente_id": 8,
+  "fecha": "2025-04-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 66,
+  "cliente_id": 18,
+  "fecha": "2025-10-29",
+  "estado": "cancelado"
+ },
+ {
+  "id": 67,
+  "cliente_id": 20,
+  "fecha": "2025-01-08",
+  "estado": "enviado"
+ },
+ {
+  "id": 68,
+  "cliente_id": 19,
+  "fecha": "2025-12-24",
+  "estado": "cancelado"
+ },
+ {
+  "id": 69,
+  "cliente_id": 4,
+  "fecha": "2025-05-10",
+  "estado": "cancelado"
+ },
+ {
+  "id": 70,
+  "cliente_id": 4,
+  "fecha": "2025-03-19",
+  "estado": "entregado"
+ },
+ {
+  "id": 71,
+  "cliente_id": 15,
+  "fecha": "2025-09-25",
+  "estado": "entregado"
+ },
+ {
+  "id": 72,
+  "cliente_id": 14,
+  "fecha": "2025-05-16",
+  "estado": "enviado"
+ },
+ {
+  "id": 73,
+  "cliente_id": 11,
+  "fecha": "2025-01-02",
+  "estado": "entregado"
+ },
+ {
+  "id": 74,
+  "cliente_id": 5,
+  "fecha": "2025-12-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 75,
+  "cliente_id": 10,
+  "fecha": "2025-05-17",
+  "estado": "pendiente"
+ },
+ {
+  "id": 76,
+  "cliente_id": 20,
+  "fecha": "2025-11-01",
+  "estado": "enviado"
+ },
+ {
+  "id": 77,
+  "cliente_id": 26,
+  "fecha": "2025-05-20",
+  "estado": "entregado"
+ },
+ {
+  "id": 78,
+  "cliente_id": 2,
+  "fecha": "2025-02-16",
+  "estado": "entregado"
+ },
+ {
+  "id": 79,
+  "cliente_id": 3,
+  "fecha": "2025-03-31",
+  "estado": "entregado"
+ },
+ {
+  "id": 80,
+  "cliente_id": 22,
+  "fecha": "2025-06-14",
+  "estado": "enviado"
+ },
+ {
+  "id": 81,
+  "cliente_id": 19,
+  "fecha": "2025-12-06",
+  "estado": "cancelado"
+ },
+ {
+  "id": 82,
+  "cliente_id": 21,
+  "fecha": "2025-05-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 83,
+  "cliente_id": 32,
+  "fecha": "2025-11-17",
+  "estado": "entregado"
+ },
+ {
+  "id": 84,
+  "cliente_id": 36,
+  "fecha": "2025-03-09",
+  "estado": "cancelado"
+ },
+ {
+  "id": 85,
+  "cliente_id": 1,
+  "fecha": "2025-10-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 86,
+  "cliente_id": 10,
+  "fecha": "2025-09-13",
+  "estado": "cancelado"
+ },
+ {
+  "id": 87,
+  "cliente_id": 30,
+  "fecha": "2025-10-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 88,
+  "cliente_id": 27,
+  "fecha": "2025-06-24",
+  "estado": "cancelado"
+ },
+ {
+  "id": 89,
+  "cliente_id": 32,
+  "fecha": "2025-03-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 90,
+  "cliente_id": 25,
+  "fecha": "2025-04-30",
+  "estado": "pendiente"
+ },
+ {
+  "id": 91,
+  "cliente_id": 32,
+  "fecha": "2025-01-19",
+  "estado": "entregado"
+ },
+ {
+  "id": 92,
+  "cliente_id": 10,
+  "fecha": "2025-07-29",
+  "estado": "pendiente"
+ },
+ {
+  "id": 93,
+  "cliente_id": 26,
+  "fecha": "2025-11-29",
+  "estado": "entregado"
+ },
+ {
+  "id": 94,
+  "cliente_id": 35,
+  "fecha": "2025-01-19",
+  "estado": "enviado"
+ },
+ {
+  "id": 95,
+  "cliente_id": 28,
+  "fecha": "2025-02-20",
+  "estado": "enviado"
+ },
+ {
+  "id": 96,
+  "cliente_id": 20,
+  "fecha": "2025-01-15",
+  "estado": "entregado"
+ },
+ {
+  "id": 97,
+  "cliente_id": 24,
+  "fecha": "2025-08-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 98,
+  "cliente_id": 16,
+  "fecha": "2025-09-12",
+  "estado": "cancelado"
+ },
+ {
+  "id": 99,
+  "cliente_id": 30,
+  "fecha": "2025-05-11",
+  "estado": "enviado"
+ },
+ {
+  "id": 100,
+  "cliente_id": 28,
+  "fecha": "2025-12-20",
+  "estado": "entregado"
+ },
+ {
+  "id": 101,
+  "cliente_id": 23,
+  "fecha": "2025-10-22",
+  "estado": "entregado"
+ },
+ {
+  "id": 102,
+  "cliente_id": 4,
+  "fecha": "2025-11-07",
+  "estado": "enviado"
+ },
+ {
+  "id": 103,
+  "cliente_id": 17,
+  "fecha": "2025-12-14",
+  "estado": "enviado"
+ },
+ {
+  "id": 104,
+  "cliente_id": 3,
+  "fecha": "2025-10-24",
+  "estado": "entregado"
+ },
+ {
+  "id": 105,
+  "cliente_id": 27,
+  "fecha": "2025-03-31",
+  "estado": "entregado"
+ },
+ {
+  "id": 106,
+  "cliente_id": 19,
+  "fecha": "2025-06-23",
+  "estado": "pendiente"
+ },
+ {
+  "id": 107,
+  "cliente_id": 1,
+  "fecha": "2025-05-16",
+  "estado": "entregado"
+ },
+ {
+  "id": 108,
+  "cliente_id": 2,
+  "fecha": "2025-11-14",
+  "estado": "pendiente"
+ },
+ {
+  "id": 109,
+  "cliente_id": 27,
+  "fecha": "2025-03-01",
+  "estado": "entregado"
+ },
+ {
+  "id": 110,
+  "cliente_id": 8,
+  "fecha": "2025-02-19",
+  "estado": "entregado"
+ },
+ {
+  "id": 111,
+  "cliente_id": 35,
+  "fecha": "2025-08-03",
+  "estado": "entregado"
+ },
+ {
+  "id": 112,
+  "cliente_id": 27,
+  "fecha": "2025-05-24",
+  "estado": "entregado"
+ },
+ {
+  "id": 113,
+  "cliente_id": 24,
+  "fecha": "2025-10-06",
+  "estado": "cancelado"
+ },
+ {
+  "id": 114,
+  "cliente_id": 6,
+  "fecha": "2025-12-06",
+  "estado": "entregado"
+ },
+ {
+  "id": 115,
+  "cliente_id": 16,
+  "fecha": "2025-03-06",
+  "estado": "enviado"
+ },
+ {
+  "id": 116,
+  "cliente_id": 14,
+  "fecha": "2025-04-30",
+  "estado": "entregado"
+ },
+ {
+  "id": 117,
+  "cliente_id": 35,
+  "fecha": "2025-05-09",
+  "estado": "enviado"
+ },
+ {
+  "id": 118,
+  "cliente_id": 1,
+  "fecha": "2025-07-03",
+  "estado": "enviado"
+ },
+ {
+  "id": 119,
+  "cliente_id": 17,
+  "fecha": "2025-01-27",
+  "estado": "entregado"
+ },
+ {
+  "id": 120,
+  "cliente_id": 7,
+  "fecha": "2025-08-20",
+  "estado": "entregado"
+ },
+ {
+  "id": 121,
+  "cliente_id": 30,
+  "fecha": "2025-11-26",
+  "estado": "cancelado"
+ },
+ {
+  "id": 122,
+  "cliente_id": 28,
+  "fecha": "2025-12-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 123,
+  "cliente_id": 36,
+  "fecha": "2025-12-31",
+  "estado": "entregado"
+ },
+ {
+  "id": 124,
+  "cliente_id": 36,
+  "fecha": "2025-04-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 125,
+  "cliente_id": 27,
+  "fecha": "2025-02-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 126,
+  "cliente_id": 6,
+  "fecha": "2025-02-13",
+  "estado": "entregado"
+ },
+ {
+  "id": 127,
+  "cliente_id": 36,
+  "fecha": "2025-01-31",
+  "estado": "entregado"
+ },
+ {
+  "id": 128,
+  "cliente_id": 4,
+  "fecha": "2025-05-28",
+  "estado": "enviado"
+ },
+ {
+  "id": 129,
+  "cliente_id": 15,
+  "fecha": "2025-02-25",
+  "estado": "entregado"
+ },
+ {
+  "id": 130,
+  "cliente_id": 36,
+  "fecha": "2025-01-14",
+  "estado": "enviado"
+ },
+ {
+  "id": 131,
+  "cliente_id": 23,
+  "fecha": "2025-01-04",
+  "estado": "entregado"
+ },
+ {
+  "id": 132,
+  "cliente_id": 2,
+  "fecha": "2025-02-16",
+  "estado": "enviado"
+ },
+ {
+  "id": 133,
+  "cliente_id": 11,
+  "fecha": "2025-07-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 134,
+  "cliente_id": 4,
+  "fecha": "2025-12-12",
+  "estado": "entregado"
+ },
+ {
+  "id": 135,
+  "cliente_id": 23,
+  "fecha": "2025-08-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 136,
+  "cliente_id": 14,
+  "fecha": "2025-06-04",
+  "estado": "cancelado"
+ },
+ {
+  "id": 137,
+  "cliente_id": 1,
+  "fecha": "2025-09-12",
+  "estado": "enviado"
+ },
+ {
+  "id": 138,
+  "cliente_id": 15,
+  "fecha": "2025-09-14",
+  "estado": "entregado"
+ },
+ {
+  "id": 139,
+  "cliente_id": 5,
+  "fecha": "2025-06-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 140,
+  "cliente_id": 30,
+  "fecha": "2025-12-20",
+  "estado": "cancelado"
+ },
+ {
+  "id": 141,
+  "cliente_id": 16,
+  "fecha": "2025-08-12",
+  "estado": "entregado"
+ },
+ {
+  "id": 142,
+  "cliente_id": 22,
+  "fecha": "2025-04-24",
+  "estado": "entregado"
+ },
+ {
+  "id": 143,
+  "cliente_id": 34,
+  "fecha": "2025-09-19",
+  "estado": "entregado"
+ },
+ {
+  "id": 144,
+  "cliente_id": 13,
+  "fecha": "2025-03-30",
+  "estado": "enviado"
+ },
+ {
+  "id": 145,
+  "cliente_id": 32,
+  "fecha": "2025-08-26",
+  "estado": "enviado"
+ },
+ {
+  "id": 146,
+  "cliente_id": 20,
+  "fecha": "2025-05-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 147,
+  "cliente_id": 4,
+  "fecha": "2025-07-08",
+  "estado": "pendiente"
+ },
+ {
+  "id": 148,
+  "cliente_id": 33,
+  "fecha": "2025-07-16",
+  "estado": "entregado"
+ },
+ {
+  "id": 149,
+  "cliente_id": 13,
+  "fecha": "2025-06-14",
+  "estado": "enviado"
+ },
+ {
+  "id": 150,
+  "cliente_id": 6,
+  "fecha": "2025-09-16",
+  "estado": "enviado"
+ },
+ {
+  "id": 151,
+  "cliente_id": 29,
+  "fecha": "2025-08-13",
+  "estado": "entregado"
+ },
+ {
+  "id": 152,
+  "cliente_id": 27,
+  "fecha": "2025-06-23",
+  "estado": "enviado"
+ },
+ {
+  "id": 153,
+  "cliente_id": 22,
+  "fecha": "2025-02-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 154,
+  "cliente_id": 23,
+  "fecha": "2025-06-08",
+  "estado": "cancelado"
+ },
+ {
+  "id": 155,
+  "cliente_id": 34,
+  "fecha": "2025-02-17",
+  "estado": "enviado"
+ },
+ {
+  "id": 156,
+  "cliente_id": 32,
+  "fecha": "2025-04-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 157,
+  "cliente_id": 33,
+  "fecha": "2025-10-04",
+  "estado": "pendiente"
+ },
+ {
+  "id": 158,
+  "cliente_id": 9,
+  "fecha": "2025-11-02",
+  "estado": "entregado"
+ },
+ {
+  "id": 159,
+  "cliente_id": 3,
+  "fecha": "2025-07-30",
+  "estado": "entregado"
+ },
+ {
+  "id": 160,
+  "cliente_id": 15,
+  "fecha": "2025-10-01",
+  "estado": "entregado"
+ },
+ {
+  "id": 161,
+  "cliente_id": 27,
+  "fecha": "2025-03-24",
+  "estado": "pendiente"
+ },
+ {
+  "id": 162,
+  "cliente_id": 24,
+  "fecha": "2025-10-11",
+  "estado": "cancelado"
+ },
+ {
+  "id": 163,
+  "cliente_id": 11,
+  "fecha": "2025-05-20",
+  "estado": "entregado"
+ },
+ {
+  "id": 164,
+  "cliente_id": 23,
+  "fecha": "2025-01-14",
+  "estado": "entregado"
+ },
+ {
+  "id": 165,
+  "cliente_id": 21,
+  "fecha": "2025-02-20",
+  "estado": "pendiente"
+ },
+ {
+  "id": 166,
+  "cliente_id": 9,
+  "fecha": "2025-12-28",
+  "estado": "entregado"
+ },
+ {
+  "id": 167,
+  "cliente_id": 17,
+  "fecha": "2025-04-21",
+  "estado": "pendiente"
+ },
+ {
+  "id": 168,
+  "cliente_id": 30,
+  "fecha": "2025-02-02",
+  "estado": "entregado"
+ },
+ {
+  "id": 169,
+  "cliente_id": 1,
+  "fecha": "2025-11-11",
+  "estado": "entregado"
+ },
+ {
+  "id": 170,
+  "cliente_id": 33,
+  "fecha": "2025-10-11",
+  "estado": "entregado"
+ },
+ {
+  "id": 171,
+  "cliente_id": 23,
+  "fecha": "2025-05-04",
+  "estado": "enviado"
+ },
+ {
+  "id": 172,
+  "cliente_id": 22,
+  "fecha": "2025-03-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 173,
+  "cliente_id": 5,
+  "fecha": "2025-08-23",
+  "estado": "entregado"
+ },
+ {
+  "id": 174,
+  "cliente_id": 20,
+  "fecha": "2025-09-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 175,
+  "cliente_id": 18,
+  "fecha": "2025-03-05",
+  "estado": "enviado"
+ },
+ {
+  "id": 176,
+  "cliente_id": 24,
+  "fecha": "2025-09-23",
+  "estado": "entregado"
+ },
+ {
+  "id": 177,
+  "cliente_id": 28,
+  "fecha": "2025-11-05",
+  "estado": "cancelado"
+ },
+ {
+  "id": 178,
+  "cliente_id": 6,
+  "fecha": "2025-06-17",
+  "estado": "enviado"
+ },
+ {
+  "id": 179,
+  "cliente_id": 29,
+  "fecha": "2025-01-22",
+  "estado": "enviado"
+ },
+ {
+  "id": 180,
+  "cliente_id": 26,
+  "fecha": "2025-07-06",
+  "estado": "entregado"
+ },
+ {
+  "id": 181,
+  "cliente_id": 29,
+  "fecha": "2025-01-18",
+  "estado": "entregado"
+ },
+ {
+  "id": 182,
+  "cliente_id": 3,
+  "fecha": "2025-11-06",
+  "estado": "entregado"
+ },
+ {
+  "id": 183,
+  "cliente_id": 26,
+  "fecha": "2025-06-10",
+  "estado": "enviado"
+ },
+ {
+  "id": 184,
+  "cliente_id": 32,
+  "fecha": "2025-09-23",
+  "estado": "entregado"
+ },
+ {
+  "id": 185,
+  "cliente_id": 29,
+  "fecha": "2025-04-20",
+  "estado": "cancelado"
+ },
+ {
+  "id": 186,
+  "cliente_id": 12,
+  "fecha": "2025-08-16",
+  "estado": "cancelado"
+ },
+ {
+  "id": 187,
+  "cliente_id": 12,
+  "fecha": "2025-07-05",
+  "estado": "entregado"
+ },
+ {
+  "id": 188,
+  "cliente_id": 16,
+  "fecha": "2025-09-10",
+  "estado": "entregado"
+ },
+ {
+  "id": 189,
+  "cliente_id": 20,
+  "fecha": "2025-07-23",
+  "estado": "cancelado"
+ },
+ {
+  "id": 190,
+  "cliente_id": 29,
+  "fecha": "2025-08-27",
+  "estado": "enviado"
+ },
+ {
+  "id": 191,
+  "cliente_id": 4,
+  "fecha": "2025-03-05",
+  "estado": "entregado"
+ },
+ {
+  "id": 192,
+  "cliente_id": 34,
+  "fecha": "2025-05-26",
+  "estado": "pendiente"
+ },
+ {
+  "id": 193,
+  "cliente_id": 35,
+  "fecha": "2025-02-17",
+  "estado": "entregado"
+ },
+ {
+  "id": 194,
+  "cliente_id": 22,
+  "fecha": "2025-10-16",
+  "estado": "entregado"
+ },
+ {
+  "id": 195,
+  "cliente_id": 17,
+  "fecha": "2025-11-30",
+  "estado": "entregado"
+ },
+ {
+  "id": 196,
+  "cliente_id": 20,
+  "fecha": "2025-08-21",
+  "estado": "entregado"
+ },
+ {
+  "id": 197,
+  "cliente_id": 27,
+  "fecha": "2025-09-05",
+  "estado": "entregado"
+ },
+ {
+  "id": 198,
+  "cliente_id": 9,
+  "fecha": "2025-07-09",
+  "estado": "entregado"
+ },
+ {
+  "id": 199,
+  "cliente_id": 30,
+  "fecha": "2025-03-04",
+  "estado": "entregado"
+ },
+ {
+  "id": 200,
+  "cliente_id": 25,
+  "fecha": "2025-11-12",
+  "estado": "entregado"
+ }
+]

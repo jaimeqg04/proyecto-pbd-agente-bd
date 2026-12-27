@@ -1,0 +1,142 @@
+[
+ {
+  "id": 1,
+  "nombre": "Portátil",
+  "categoria": "Informática",
+  "precio": 515,
+  "stock": 5
+ },
+ {
+  "id": 2,
+  "nombre": "Monitor",
+  "categoria": "Informática",
+  "precio": 58,
+  "stock": 55
+ },
+ {
+  "id": 3,
+  "nombre": "Teclado",
+  "categoria": "Informática",
+  "precio": 122,
+  "stock": 9
+ },
+ {
+  "id": 4,
+  "nombre": "Ratón",
+  "categoria": "Informática",
+  "precio": 173,
+  "stock": 50
+ },
+ {
+  "id": 5,
+  "nombre": "Disco SSD",
+  "categoria": "Informática",
+  "precio": 442,
+  "stock": 38
+ },
+ {
+  "id": 6,
+  "nombre": "Webcam",
+  "categoria": "Informática",
+  "precio": 75,
+  "stock": 24
+ },
+ {
+  "id": 7,
+  "nombre": "Auriculares",
+  "categoria": "Audio",
+  "precio": 400,
+  "stock": 38
+ },
+ {
+  "id": 8,
+  "nombre": "Altavoz",
+  "categoria": "Audio",
+  "precio": 489,
+  "stock": 33
+ },
+ {
+  "id": 9,
+  "nombre": "Micrófono",
+  "categoria": "Audio",
+  "precio": 267,
+  "stock": 35
+ },
+ {
+  "id": 10,
+  "nombre": "Barra de sonido",
+  "categoria": "Audio",
+  "precio": 21,
+  "stock": 43
+ },
+ {
+  "id": 11,
+  "nombre": "Lámpara",
+  "categoria": "Hogar",
+  "precio": 127,
+  "stock": 43
+ },
+ {
+  "id": 12,
+  "nombre": "Cafetera",
+  "categoria": "Hogar",
+  "precio": 559,
+  "stock": 48
+ },
+ {
+  "id": 13,
+  "nombre": "Aspiradora",
+  "categoria": "Hogar",
+  "precio": 283,
+  "stock": 49
+ },
+ {
+  "id": 14,
+  "nombre": "Ventilador",
+  "categoria": "Hogar",
+  "precio": 358,
+  "stock": 7
+ },
+ {
+  "id": 15,
+  "nombre": "Tostadora",
+  "categoria": "Hogar",
+  "precio": 310,
+  "stock": 27
+ },
+ {
+  "id": 16,
+  "nombre": "Silla",
+  "categoria": "Oficina",
+  "precio": 171,
+  "stock": 29
+ },
+ {
+  "id": 17,
+  "nombre": "Escritorio",
+  "categoria": "Oficina",
+  "precio": 13,
+  "stock": 46
+ },
+ {
+  "id": 18,
+  "nombre": "Impresora",
+  "categoria": "Oficina",
+  "precio": 279,
+  "stock": 32
+ },
+ {
+  "id": 19,
+  "nombre": "Archivador",
+  "categoria": "Oficina",
+  "precio": 192,
+  "stock": 32
+ },
+ {
+  "id": 20,
+  "nombre": "Pizarra",
+  "categoria": "Oficina",
+  "precio": 118,
+  "stock": 55
+ }
+]

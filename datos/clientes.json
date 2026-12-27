@@ -1,0 +1,242 @@
+[
+ {
+  "id": 1,
+  "nombre": "Luis Moreno",
+  "ciudad": "Madrid",
+  "fecha_alta": "2024-01-25"
+ },
+ {
+  "id": 2,
+  "nombre": "Ana Sánchez",
+  "ciudad": "Madrid",
+  "fecha_alta": "2024-01-03"
+ },
+ {
+  "id": 3,
+  "nombre": "Lucía Sánchez",
+  "ciudad": "Valencia",
+  "fecha_alta": "2024-09-10"
+ },
+ {
+  "id": 4,
+  "nombre": "Pablo Ruiz",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-02-14"
+ },
+ {
+  "id": 5,
+  "nombre": "Pablo Romero",
+  "ciudad": "Cáceres",
+  "fecha_alta": "2024-07-03"
+ },
+ {
+  "id": 6,
+  "nombre": "Marta López",
+  "ciudad": "Madrid",
+  "fecha_alta": "2024-01-23"
+ },
+ {
+  "id": 7,
+  "nombre": "Luis Díaz",
+  "ciudad": "Madrid",
+  "fecha_alta": "2024-07-19"
+ },
+ {
+  "id": 8,
+  "nombre": "Sara Díaz",
+  "ciudad": "Valencia",
+  "fecha_alta": "2024-10-05"
+ },
+ {
+  "id": 9,
+  "nombre": "Luis Sánchez",
+  "ciudad": "Bilbao",
+  "fecha_alta": "2024-01-06"
+ },
+ {
+  "id": 10,
+  "nombre": "Elena Moreno",
+  "ciudad": "Bilbao",
+  "fecha_alta": "2023-07-16"
+ },
+ {
+  "id": 11,
+  "nombre": "Ana Romero",
+  "ciudad": "Madrid",
+  "fecha_alta": "2023-02-16"
+ },
+ {
+  "id": 12,
+  "nombre": "Diego Moreno",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2023-10-24"
+ },
+ {
+  "id": 13,
+  "nombre": "Sara Ruiz",
+  "ciudad": "Madrid",
+  "fecha_alta": "2023-08-27"
+ },
+ {
+  "id": 14,
+  "nombre": "Pablo Sánchez",
+  "ciudad": "Madrid",
+  "fecha_alta": "2024-01-25"
+ },
+ {
+  "id": 15,
+  "nombre": "Pablo Díaz",
+  "ciudad": "Valencia",
+  "fecha_alta": "2024-04-09"
+ },
+ {
+  "id": 16,
+  "nombre": "Sara García",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-06-16"
+ },
+ {
+  "id": 17,
+  "nombre": "Sara Romero",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-12-30"
+ },
+ {
+  "id": 18,
+  "nombre": "Diego Díaz",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2024-11-17"
+ },
+ {
+  "id": 19,
+  "nombre": "Luis Romero",
+  "ciudad": "Valencia",
+  "fecha_alta": "2024-11-30"
+ },
+ {
+  "id": 20,
+  "nombre": "Javier Díaz",
+  "ciudad": "Madrid",
+  "fecha_alta": "2024-09-15"
+ },
+ {
+  "id": 21,
+  "nombre": "Javier López",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2024-06-30"
+ },
+ {
+  "id": 22,
+  "nombre": "Javier Romero",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2023-06-17"
+ },
+ {
+  "id": 23,
+  "nombre": "Lucía Pérez",
+  "ciudad": "Cáceres",
+  "fecha_alta": "2024-01-24"
+ },
+ {
+  "id": 24,
+  "nombre": "Pablo Pérez",
+  "ciudad": "Valencia",
+  "fecha_alta": "2024-10-17"
+ },
+ {
+  "id": 25,
+  "nombre": "Diego Ruiz",
+  "ciudad": "Bilbao",
+  "fecha_alta": "2023-08-13"
+ },
+ {
+  "id": 26,
+  "nombre": "Diego Sánchez",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-02-27"
+ },
+ {
+  "id": 27,
+  "nombre": "Lucía Díaz",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2023-02-02"
+ },
+ {
+  "id": 28,
+  "nombre": "Diego Pérez",
+  "ciudad": "Valencia",
+  "fecha_alta": "2024-02-15"
+ },
+ {
+  "id": 29,
+  "nombre": "Elena Sánchez",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-03-09"
+ },
+ {
+  "id": 30,
+  "nombre": "Ana García",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2024-08-03"
+ },
+ {
+  "id": 31,
+  "nombre": "Elena García",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-08-06"
+ },
+ {
+  "id": 32,
+  "nombre": "Luis Pérez",
+  "ciudad": "Cáceres",
+  "fecha_alta": "2024-02-10"
+ },
+ {
+  "id": 33,
+  "nombre": "Carlos Pérez",
+  "ciudad": "Cáceres",
+  "fecha_alta": "2023-05-27"
+ },
+ {
+  "id": 34,
+  "nombre": "Sara Pérez",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-05-23"
+ },
+ {
+  "id": 35,
+  "nombre": "Marta Díaz",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2024-07-28"
+ },
+ {
+  "id": 36,
+  "nombre": "Elena Romero",
+  "ciudad": "Bilbao",
+  "fecha_alta": "2023-09-27"
+ },
+ {
+  "id": 37,
+  "nombre": "Luis López",
+  "ciudad": "Bilbao",
+  "fecha_alta": "2024-03-14"
+ },
+ {
+  "id": 38,
+  "nombre": "Diego López",
+  "ciudad": "Bilbao",
+  "fecha_alta": "2024-02-13"
+ },
+ {
+  "id": 39,
+  "nombre": "Carlos Romero",
+  "ciudad": "Valencia",
+  "fecha_alta": "2023-08-13"
+ },
+ {
+  "id": 40,
+  "nombre": "Ana Moreno",
+  "ciudad": "Sevilla",
+  "fecha_alta": "2024-06-05"
+ }
+]
