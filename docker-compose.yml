@@ -1,3 +1,4 @@
+
 services:
   mongodb:
     image: mongo:7
@@ -10,6 +11,22 @@ services:
       MONGO_INITDB_ROOT_PASSWORD: ${MONGO_ADMIN_PASS:-adminpass}
     volumes:
       - mongo_data:/data/db
-
+ 
+  postgres:
+    image: postgres:17
+    container_name: pbd_postgres
+    restart: unless-stopped
+    environment:
+      POSTGRES_PASSWORD: ${PG_ADMIN_PASSWORD:-postgres}
+    ports:
+      - "${PG_PORT:-5432}:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "postgres", "-h", "localhost"]
+      interval: 3s
+      retries: 20
+ 
 volumes:
   mongo_data:
+  postgres_data:
