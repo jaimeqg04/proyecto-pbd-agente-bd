@@ -1,6 +1,6 @@
 # Memoria del Proyecto — Parte MongoDB e Interfaz del Asistente
 
-> **Nota:** Este documento recoge de forma estructurada toda la parte correspondiente a **MongoDB**, el agente **`AgenteMongo` con LangChain**, la **evaluación sobre 3 modelos locales** y la **interfaz web en Streamlit (`app.py`)**, listo para integrarse en la memoria conjunta junto con la parte de PostgreSQL y la comparativa global.
+> **Nota:** Este documento recoge la parte de **MongoDB (`AgenteMongo`)**, su evaluación sobre 3 modelos locales y la **interfaz web en Streamlit (`app.py`)**. La memoria conjunta completa (junto con [`MEMORIA_PARTE_POSTGRESQL.md`](MEMORIA_PARTE_POSTGRESQL.md), la comparativa global y las capturas) se encuentra en [`MEMORIA_PROYECTO_PBD.pdf`](MEMORIA_PROYECTO_PBD.pdf).
 
 ---
 
@@ -174,27 +174,25 @@ Se revisaron manualmente todos los fallos registrados en los tres CSVs para conf
 Para cumplir con el requisito de construir un asistente utilizable por un usuario final y facilitar la demostración conjunta del proyecto, se implementó una aplicación web en **Streamlit** (`app.py`) dividida en dos pestañas:
 
 ### 5.1. Panel lateral de configuración
-- **Selector de base de datos:** arranca con **MongoDB** listo y detecta automáticamente el archivo `agente_postgres.py` (`AgentePostgres`). En cuanto se integra el agente de PostgreSQL, habilita sin cambios de código las opciones **PostgreSQL** y **Comparar ambas** (ejecución lado a lado de la misma pregunta en las dos bases de datos).
+- **Selector de base de datos:** permite elegir entre **MongoDB**, **PostgreSQL** (`agente_postgres.py`) y el modo **Comparar ambas** (ejecución lado a lado de la misma pregunta en las dos bases de datos).
 - **Selector de modelo LLM:** permite elegir entre `ollama:qwen2.5-coder`, `ollama:llama3`, `ollama:mistral`, muestra `openai:gpt-4o-mini` si existe `OPENAI_API_KEY` en `.env`, e incluye un campo libre (`proveedor:nombre`).
 - **Respuesta redactada opcional:** casilla desactivable que invoca `explicar_resultado(...)` (limitada a 200 tokens) para añadir una respuesta breve en lenguaje natural sobre los datos devueltos.
-- **Indicador de estado en vivo:** confirma visualmente que MongoDB está conectado con usuario de solo lectura y muestra el estado de PostgreSQL.
+- **Indicador de estado en vivo:** confirma visualmente que MongoDB y PostgreSQL están conectados en modo solo lectura.
 - **5 preguntas originales de demostración:** accesos rápidos con preguntas distintas a las de `preguntas.json` para demostrar generalización real en directo.
 
 ### 5.2. Pestañas de la aplicación
 1. **Asistente interactivo:** interfaz conversacional (`st.chat_message` / `st.chat_input`) que muestra el historial, los resultados en tabla interactiva (`st.dataframe`), el tiempo de respuesta (con temporizador de respaldo por si un agente no informa `Respuesta.tiempo`) y un bloque desplegable con el pipeline MongoDB o la consulta SQL formateados con indentación legible.
-2. **Resultados de evaluación:** escanea automáticamente todos los ficheros `resultados_*.csv` de la carpeta (tanto de `AgenteMongo` como de `AgentePostgres` al integrarse) y genera tarjetas de métricas, tabla comparativa por dificultad, gráfico de barras de precisión y un explorador filtrable para inspeccionar cada pregunta, consulta y error.
+2. **Resultados de evaluación:** escanea automáticamente todos los ficheros `resultados_*.csv` de la carpeta y genera tarjetas de métricas, tabla comparativa por dificultad, gráfico de barras de precisión y un explorador filtrable para inspeccionar cada pregunta, consulta y error.
 
-### 5.3. Capturas recomendadas para insertar en la memoria final
-Al maquetar el documento final (Word / PDF), se recomienda incluir **3 capturas** de `streamlit run app.py`:
-1. **Captura 1:** Pestaña *Asistente interactivo* respondiendo una pregunta con tabla de resultados y el desplegable *"Pipeline MongoDB generado"* abierto.
-2. **Captura 2:** Pestaña *Resultados de evaluación* mostrando las métricas de los 3 modelos, la tabla resumen y el gráfico de barras de precisión.
-3. **Captura 3 (tras integrar con PostgreSQL):** Modo *"Comparar ambas"* ejecutando una misma pregunta en paralelo sobre MongoDB y PostgreSQL.
+### 5.3. Capturas de la interfaz en funcionamiento
+1. **Asistente interactivo sobre MongoDB (`captures/capture_1_mongo.png`):** consulta de productos de Informática con precio inferior a 200 €, tabla de resultados y pipeline MQL desplegado.
 
----
+   ![Asistente interactivo sobre MongoDB](captures/capture_1_mongo.png)
 
-## 6. Huecos pendientes para el cierre conjunto con tu compañero
-*(Borrar esta sección al entregar la memoria final)*
+2. **Panel de resultados de evaluación (`captures/capture_2_evaluacion_mongo.png`):** métricas KPI de los tres modelos sobre MongoDB, tabla por dificultad y gráfico comparativo.
 
-1. Integrar `agente_postgres.py` en la misma carpeta y tomar la **Captura 3** en Streamlit (modo *"Comparar ambas"*).
-2. Unir los 3 CSVs de MongoDB con los 3 CSVs de PostgreSQL para añadir la **sección de comparativa global (SQL vs. MongoDB)** y las **conclusiones conjuntas**.
-3. Eliminar el archivo provisional `ejemplo_agente.py` antes de la entrega final.
+   ![Resultados de evaluación en Streamlit](captures/capture_2_evaluacion_mongo.png)
+
+3. **Modo «Comparar ambas» (`captures/capture_3_compare.png`):** ejecución paralela sobre MongoDB (12,77 s, pipeline MQL) y PostgreSQL (3,82 s, consulta SQL) devolviendo las mismas 8 filas.
+
+   ![Comparación lado a lado MongoDB vs PostgreSQL](captures/capture_3_compare.png)

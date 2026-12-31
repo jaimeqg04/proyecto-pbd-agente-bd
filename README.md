@@ -29,3 +29,6 @@ Más detalle: [PostgreSQL](README_POSTGRES.md) y [MongoDB e interfaz](README_MON
 - `agente_postgres.py`, `agente_mongo.py`: los dos agentes
 - `cargar_postgres.py`, `cargar_mongo.py`: carga de datos
 - `app.py`: interfaz web en Streamlit
+- `MEMORIA_PROYECTO_PBD.pdf`: memoria final conjunta del proyecto
+- `MEMORIA_PARTE_POSTGRESQL.md`, `MEMORIA_PARTE_MONGODB.md`: memorias técnicas por motor
+- `captures/`: capturas de la interfaz web

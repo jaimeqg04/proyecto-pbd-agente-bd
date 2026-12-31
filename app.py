@@ -1,8 +1,8 @@
 """Interfaz web del asistente de consultas a bases de datos con LLMs (Streamlit).
 
 Soporta:
-- AgenteMongo (MongoDB) conectado de serie.
-- Detección automática de AgentePostgres (PostgreSQL) en cuanto se integre `agente_postgres.py`.
+- AgenteMongo (MongoDB) y AgentePostgres (PostgreSQL) integrados bajo la misma interfaz común.
+- Modo individual (MongoDB o PostgreSQL) y modo comparativo lado a lado ("Comparar ambas").
 - Pestaña interactiva tipo chat con consulta generada, tabla de resultados y tiempos.
 - Pestaña de evaluación que carga automáticamente los CSVs `resultados_*.csv`.
 """
@@ -21,9 +21,11 @@ from typing import Any
 import pandas as pd
 import streamlit as st
 from dotenv import load_dotenv
+from langchain_core.messages import HumanMessage
 
 from agente_mongo import AgenteMongo
 from comun.interfaz import Respuesta
+from comun.llm import cargar_modelo
 
 RAIZ = Path(__file__).resolve().parent
 load_dotenv(RAIZ / ".env")
@@ -57,9 +59,39 @@ def cargar_agente_postgres():
         clase = getattr(mod, "AgentePostgres")
         return clase(), None
     except ModuleNotFoundError:
-        return None, "Pendiente de integrar `agente_postgres.py` (rama PostgreSQL)."
+        return None, "No se encontró `agente_postgres.py` en el proyecto."
     except Exception as e:
         return None, f"Error al inicializar AgentePostgres: {e}"
+
+
+@st.cache_resource(show_spinner=False)
+def cargar_llm_explicacion(modelo: str):
+    llm = cargar_modelo(modelo)
+    if modelo.startswith("ollama:"):
+        llm = llm.model_copy(update={"num_predict": 200})
+    return llm
+
+
+def explicar_resultado_generico(
+    pregunta: str,
+    nombre_bd: str,
+    consulta: str,
+    resultado: list[Any],
+    modelo: str,
+) -> str:
+    """Redacta una respuesta breve en español para agentes sin método propio de explicación."""
+    llm = cargar_llm_explicacion(modelo)
+    muestra = resultado[:20]
+    prompt = (
+        f"Responde brevemente en español y de forma clara a la pregunta del usuario "
+        f"basándote ÚNICAMENTE en los resultados devueltos por {nombre_bd}.\n"
+        f"Pregunta: {pregunta}\n"
+        f"Consulta ejecutada: {consulta}\n"
+        f"Resultados ({len(resultado)} filas, mostrando hasta 20): "
+        f"{json.dumps(muestra, ensure_ascii=False, default=str)}"
+    )
+    resp = llm.invoke([HumanMessage(content=prompt)])
+    return resp.content if isinstance(resp.content, str) else str(resp.content)
 
 
 def formatear_consulta(consulta: str, es_mongo: bool) -> str:
@@ -100,9 +132,12 @@ def ejecutar_en_agente(
 
     tiempo_real = resp.tiempo if resp.tiempo else round(time.perf_counter() - inicio, 2)
     explicacion = ""
-    if con_explicacion and not resp.error and hasattr(agente, "explicar_resultado"):
+    if con_explicacion and not resp.error:
         try:
-            explicacion = agente.explicar_resultado(pregunta, resp.consulta, resp.resultado, modelo)
+            if hasattr(agente, "explicar_resultado"):
+                explicacion = agente.explicar_resultado(pregunta, resp.consulta, resp.resultado, modelo)
+            else:
+                explicacion = explicar_resultado_generico(pregunta, nombre_bd, resp.consulta, resp.resultado, modelo)
         except Exception:
             explicacion = ""
     return {
@@ -238,7 +273,7 @@ def main() -> None:
             st.error(f"MongoDB no disponible: {mongo_error}")
 
         if agente_postgres is not None:
-            st.success("PostgreSQL conectado")
+            st.success("PostgreSQL conectado (usuario solo lectura)")
         else:
             st.info(postgres_msg)
 

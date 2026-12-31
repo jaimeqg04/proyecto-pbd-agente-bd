@@ -5,6 +5,7 @@ import os
 import re
 import sys
 import time
+from pathlib import Path
 
 import psycopg
 from dotenv import load_dotenv
@@ -13,7 +14,7 @@ from langchain_core.messages import AIMessage, HumanMessage, SystemMessage
 from comun.interfaz import Respuesta
 from comun.llm import cargar_modelo
 
-load_dotenv()
+load_dotenv(Path(__file__).resolve().parent / ".env")
 
 INSTRUCCIONES = """Eres un experto en PostgreSQL. Traduce la pregunta a UNA sola consulta SELECT.
 

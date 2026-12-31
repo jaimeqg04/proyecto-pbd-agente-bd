@@ -8,11 +8,12 @@ import psycopg
 from dotenv import load_dotenv
 from psycopg import sql
 
-load_dotenv()
+RAIZ = Path(__file__).resolve().parent
+load_dotenv(RAIZ / ".env")
 ADMIN = dict(host="localhost", port=int(os.getenv("PG_PORT", "5432")),
              user="postgres", password=os.environ["PG_ADMIN_PASSWORD"])
 CLAVE_LECTOR = os.environ["PG_LECTOR_PASSWORD"]
-DATOS = Path(__file__).resolve().parent / "datos"
+DATOS = RAIZ / "datos"
 
 ESQUEMA = """
 DROP TABLE IF EXISTS lineas_pedido, pedidos, productos, clientes;
